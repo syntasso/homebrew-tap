@@ -5,21 +5,21 @@
 class Kratix < Formula
   desc "CLI-based tool to build Promises"
   homepage "https://docs.kratix.io/main/kratix-cli/intro"
-  version "0.19.3"
+  version "0.19.4"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.3/kratix-cli_Darwin_x86_64.tar.gz"
-      sha256 "210cda27308fd8a2f9071c0c7a3c5d09a9444e56290c5edb9cf9bf09fc28bf9c"
+      url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.4/kratix-cli_Darwin_x86_64.tar.gz"
+      sha256 "e02f9feb3b583caa3ee78080ef5c73b5d9fe08f96bcff88a95cf4fc403a7672b"
 
       def install
         bin.install "kratix"
       end
     end
     on_arm do
-      url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.3/kratix-cli_Darwin_arm64.tar.gz"
-      sha256 "9685ff7c006fee8c27edc68111bcac9b4801f86562603255193444835a445a45"
+      url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.4/kratix-cli_Darwin_arm64.tar.gz"
+      sha256 "f9abdb75e571d87f9b6148e198bf6b46f35067efac29117d1df70284ef4618ae"
 
       def install
         bin.install "kratix"
@@ -30,8 +30,8 @@ class Kratix < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.3/kratix-cli_Linux_x86_64.tar.gz"
-        sha256 "cd56446d59afb0bb623c923c3d00f83bec6b2bf71c874440a550503a418c8652"
+        url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.4/kratix-cli_Linux_x86_64.tar.gz"
+        sha256 "a9abb1ae90865839829d1a88c6579f32ddc183bb7e4d1a10de46165814f0fd85"
 
         def install
           bin.install "kratix"
@@ -40,8 +40,8 @@ class Kratix < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.3/kratix-cli_Linux_arm64.tar.gz"
-        sha256 "478bfb876a461a8be68afaae29c625367664d120489ce9daa1890d53ffe7f898"
+        url "https://github.com/syntasso/kratix-cli/releases/download/v0.19.4/kratix-cli_Linux_arm64.tar.gz"
+        sha256 "df0e9258142bdb955e5b95829620d6f6ca759082cfe6eb61be3cecdfafdc62bb"
 
         def install
           bin.install "kratix"
